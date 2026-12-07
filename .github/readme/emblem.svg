@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="산파 아이콘">
+  <title>산파</title>
+  <!-- Cockpit obsidian squircle matching Screen.kt CANVAS (#151517) -->
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="#151517" stroke="#2D2D33" stroke-width="1.5"/>
+  <!-- Signature crimson listening dot (Screen.kt DANGER #F04452) + label bar -->
+  <circle cx="24" cy="28" r="4.5" fill="#F04452"/>
+  <rect x="34" y="25.5" width="24" height="5" rx="2.5" fill="#6E6E73"/>
+  <!-- Minimal cockpit question lines (Screen.kt INK #F2F2F4) -->
+  <rect x="20" y="44" width="56" height="7.5" rx="3.75" fill="#F2F2F4"/>
+  <rect x="20" y="57.5" width="38" height="7.5" rx="3.75" fill="#9A9AA1"/>
+  <!-- Quiet ellipsis / silence space -->
+  <circle cx="66" cy="61.25" r="2.2" fill="#6E6E73"/>
+  <circle cx="73.5" cy="61.25" r="2.2" fill="#6E6E73"/>
+</svg>

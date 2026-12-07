@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 278" width="860" height="278" role="img" aria-label="산파 아키텍처">
+  <title>산파 아키텍처</title>
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#191F28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D93644" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#8B95A1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+      .title { font-size: 13.5px; font-weight: 700; fill: #191F28; }
+      .title-white { font-size: 14.5px; font-weight: 700; fill: #F2F2F4; }
+      .sub { font-size: 11px; font-weight: 400; fill: #4E5968; }
+      .sub-white { font-size: 11.5px; font-weight: 400; fill: #B0B2BA; }
+      .label { font-size: 10.5px; font-weight: 500; fill: #4E5968; }
+      .label-red { font-size: 10.5px; font-weight: 600; fill: #D93644; }
+    </style>
+  </defs>
+
+  <!-- Crisp white card background for both GitHub light & dark modes -->
+  <rect x="0.5" y="0.5" width="859" height="277" rx="14" fill="#FFFFFF" stroke="#E5E8EB" stroke-width="1"/>
+
+  <!-- Node 1: Pleos Vehicle & Car Mic -->
+  <rect x="24" y="28" width="206" height="74" rx="12" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1.4"/>
+  <text x="127" y="59" text-anchor="middle" class="font title">Pleos Vehicle · 차 마이크</text>
+  <text x="127" y="79" text-anchor="middle" class="font sub">기어 · 동승석 · 오디오 · 크기만 측정</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="234" y1="65" x2="294" y2="65" stroke="#8B95A1" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+  <text x="264" y="54" text-anchor="middle" class="font label">상태 · 음량</text>
+
+  <!-- Node 2: Sanpa AAOS App (Primary Cockpit Charcoal) -->
+  <rect x="298" y="24" width="236" height="82" rx="14" fill="#151517"/>
+  <circle cx="336" cy="52" r="4" fill="#F04452"/>
+  <text x="424" y="57" text-anchor="middle" class="font title-white">산파 차량용 앱 (AAOS)</text>
+  <text x="416" y="78" text-anchor="middle" class="font sub-white">CarGate · Voice · TalkMeter · Bank</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="538" y1="65" x2="622" y2="65" stroke="#D93644" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <text x="580" y="52" text-anchor="middle" class="font label-red">발화 · 질문</text>
+  <text x="580" y="81" text-anchor="middle" class="font label">주행 중 1줄</text>
+
+  <!-- Node 3: Pleos TTS & Display -->
+  <rect x="626" y="28" width="210" height="74" rx="12" fill="#FDF6F6" stroke="#F2C0C5" stroke-width="1.4"/>
+  <text x="731" y="59" text-anchor="middle" class="font title">Pleos TTS · 차량 화면</text>
+  <text x="731" y="79" text-anchor="middle" class="font sub">온디바이스 한국어 · 「다른 질문」</text>
+
+  <!-- Branch connectors to Bottom Row -->
+  <!-- Down-left: Together Mode (x=140) -->
+  <path d="M 358 106 L 358 134 L 140 134 L 140 170" fill="none" stroke="#8B95A1" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+  <text x="249" y="126" text-anchor="middle" class="font label">같이 탔을 때 (D + 동승석)</text>
+
+  <!-- Down-center: Vercel Server (x=416) -->
+  <line x1="416" y1="110" x2="416" y2="170" stroke="#191F28" stroke-width="1.6" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)"/>
+  <text x="426" y="152" text-anchor="start" class="font label">혼자 주차 녹음 · 답장 재생</text>
+
+  <!-- Bottom-center <-> Bottom-right: Server <-> Family Web -->
+  <line x1="546" y1="212" x2="594" y2="212" stroke="#D93644" stroke-width="1.6" marker-start="url(#arrow-red)" marker-end="url(#arrow-red)"/>
+  <text x="570" y="201" text-anchor="middle" class="font label-red">QR</text>
+
+  <!-- Bottom Node 1: Together Mode -->
+  <rect x="24" y="174" width="232" height="76" rx="12" fill="#F9FAFB" stroke="#D5DCE3" stroke-width="1.4"/>
+  <text x="140" y="205" text-anchor="middle" class="font title">질문 은행 120문 · 침묵 감지</text>
+  <text x="140" y="225" text-anchor="middle" class="font sub">출발 20초 발화 · 잦아들면 다음 물음</text>
+
+  <!-- Bottom Node 2: Vercel Server -->
+  <rect x="290" y="174" width="252" height="76" rx="12" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1.4"/>
+  <text x="416" y="205" text-anchor="middle" class="font title">Vercel 서버 · Private Blob</text>
+  <text x="416" y="225" text-anchor="middle" class="font sub">짝 코드 기반 음성 저장 · 상태 조회</text>
+
+  <!-- Bottom Node 3: Family Web -->
+  <rect x="598" y="174" width="238" height="76" rx="12" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1.4"/>
+  <text x="717" y="205" text-anchor="middle" class="font title">가족용 웹 (휴대전화)</text>
+  <text x="717" y="225" text-anchor="middle" class="font sub">한마디 청취 · 답장 녹음 → 다음 시동</text>
+</svg>
